@@ -8,7 +8,7 @@ authors:
 version: "0.1.0"
 date-released: "2026-12-10"
 license: MIT
-repository-code: "https://github.com/mhorava/roman-moving-objects"
+repository-code: "https://github.com/mhorava/roman-1083-movers"
 keywords: [asteroids, minor planets, main belt, Nancy Grace Roman Space Telescope, astrometry]
 references:
   - type: dataset
