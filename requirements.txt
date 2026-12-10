@@ -1,0 +1,16 @@
+# Exact versions of the environment used for the original run and the 2026-12-10 rerun (Python 3.13.18).
+# Install with: pip install -r requirements.txt
+numpy==2.5.3
+pandas==3.0.5
+pyarrow==26.0.1
+scipy==1.18.1
+astropy==8.0.3
+networkx==3.7
+lz4==4.4.5
+s3fs==0.4.2
+fsspec==2026.9.0
+matplotlib==3.11.2
+requests==2.34.2
+asdf==6.0.0          # only for cross-checks of the fast ASDF reader
+boto3==1.44.22
+botocore==1.44.22

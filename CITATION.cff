@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or the object lists, please cite this repository, and cite R. Pinho's ROMAN-1083E catalog for the Program 1083 moving-object search it builds on."
+title: "Moving objects in Nancy Grace Roman Space Telescope commissioning data (Program 1083): code and data"
+authors:
+  - family-names: "Horava"
+    given-names: "Matej"
+    affiliation: "Independent Researcher"
+version: "0.1.0"
+date-released: "2026-12-10"
+license: MIT
+repository-code: "https://github.com/mhorava/roman-moving-objects"
+keywords: [asteroids, minor planets, main belt, Nancy Grace Roman Space Telescope, astrometry]
+references:
+  - type: dataset
+    title: "Roman Space Telescope WFI 1083 Ecliptic Moving Solar System Objects (ROMAN-1083E)"
+    authors:
+      - family-names: "Pinho"
+        given-names: "Ricardo"
+    url: "https://huggingface.co/datasets/rpinho1/roman-1083-ecl-moving-objects"
+    license: CC-BY-4.0

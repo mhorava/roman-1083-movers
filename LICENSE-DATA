@@ -1,0 +1,10 @@
+The derived data (data/derived/, data/intermediate/), figures and text (README.md, docs/) in this
+repository are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+The underlying Roman Space Telescope data are public products of NASA and STScI, retrieved from
+s3://stpubdata/roman/public/ (programs 1083 and 1086); their use is governed by STScI's data policies, not by this licence.
+The JPL Horizons and IMCCE SkyBoT outputs in data/known/ carry those services' terms.
+Ricardo Pinho's ROMAN-1083E catalog (CC BY 4.0) is not redistributed here; the comparison tables in data/derived/ contain
+his object identifiers, match statistics and a few of his catalog fields (dynamical class, detection count, rate, F106
+magnitude) as attribution-bearing derived data.

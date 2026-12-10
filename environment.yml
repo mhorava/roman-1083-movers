@@ -1,0 +1,8 @@
+# Same pins as requirements.txt.
+name: roman-1083-movers
+channels: [conda-forge]
+dependencies:
+  - python=3.13.18
+  - pip
+  - pip:
+      - -r requirements.txt

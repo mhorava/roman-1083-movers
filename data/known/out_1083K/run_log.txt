@@ -1,0 +1,39 @@
+06:51:32 epochs [61313.68260563657, 61313.72562819444, 61313.76506553241, 61313.84403648148, 61313.93008159722, 61314.01254149305, 61314.08775421875, 61314.17379932871, 61314.25625923033]
+06:51:33 Roman geocentric distance (km): [1405357.0, 1405813.0, 1406229.0, 1407058.0, 1407955.0, 1408808.0, 1409582.0, 1410460.0, 1411297.0]
+06:51:41 SkyBoT epoch 0: 1915 objects in 2.0 deg geocentric cone
+06:51:50 SkyBoT epoch 1: 1915 objects in 2.0 deg geocentric cone
+06:51:58 SkyBoT epoch 2: 1914 objects in 2.0 deg geocentric cone
+06:52:06 SkyBoT epoch 3: 1919 objects in 2.0 deg geocentric cone
+06:52:14 SkyBoT epoch 4: 1919 objects in 2.0 deg geocentric cone
+06:52:26 SkyBoT epoch 5: 1912 objects in 2.0 deg geocentric cone
+06:52:38 SkyBoT epoch 6: 1918 objects in 2.0 deg geocentric cone
+06:52:49 SkyBoT epoch 7: 1920 objects in 2.0 deg geocentric cone
+06:53:01 SkyBoT epoch 8: 1927 objects in 2.0 deg geocentric cone
+06:53:01 candidates within field+margin at some epoch: 259
+06:53:01 Horizons queries to run: 259
+06:53:05   25/259
+06:53:08   50/259
+06:53:12   75/259
+06:53:16   100/259
+06:53:19   125/259
+06:53:22   150/259
+06:53:24   175/259
+06:53:27   200/259
+06:53:30   225/259
+06:53:33   250/259
+06:53:34 done; failures: 259
+06:53:54 epochs [61313.68260563657, 61313.72562819444, 61313.76506553241, 61313.84403648148, 61313.93008159722, 61314.01254149305, 61314.08775421875, 61314.17379932871, 61314.25625923033]
+06:53:54 Roman geocentric distance (km): [1405357.0, 1405813.0, 1406229.0, 1407058.0, 1407955.0, 1408808.0, 1409582.0, 1410460.0, 1411297.0]
+06:53:54 candidates within field+margin at some epoch: 259
+06:53:54 Horizons queries to run: 259
+06:53:57   25/259
+06:54:01   50/259
+06:54:04   75/259
+06:54:07   100/259
+06:54:10   125/259
+06:54:13   150/259
+06:54:16   175/259
+06:54:18   200/259
+06:54:21   225/259
+06:54:24   250/259
+06:54:25 done; failures: 0
